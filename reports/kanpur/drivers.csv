@@ -1,6 +1,6 @@
 driver,effect_next24h,effect_24_48h
-Wind (speed & direction),3.987370748227384,10.053349058453053
-Mixing height (atmospheric lid),1.018396872725016,3.9853029736803243
-Rain & clouds,0.7552883486464935,0.0
-"Temperature, humidity & pressure",-2.736547692740432,-4.667247908231743
-Regional pollution (CAMS model),-3.007152340087781,-3.8681847384936154
+Wind (speed & direction),11.255539517390156,15.166846804406413
+Mixing height (atmospheric lid),12.375479448000876,20.62640353050904
+Rain & clouds,0.0,0.0
+"Temperature, humidity & pressure",-0.21040101748425646,-3.4739551383684266
+Regional pollution (CAMS model),0.8028488011068818,3.8464680462225083
