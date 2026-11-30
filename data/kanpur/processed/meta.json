@@ -3,8 +3,8 @@
   "city": "Kanpur",
   "station": "Nehru Nagar, Kanpur - UPPCB",
   "sensor_id": [
-    15183,
-    12235513
+    12235513,
+    15183
   ],
   "location_id": 5662,
   "station_forced": false,
@@ -15,20 +15,20 @@
   "city_lon": 80.3319,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 13740,
+    "raw_hours": 13755,
     "out_of_range": 0,
     "low_coverage": 255,
     "stuck_values": 66,
     "spikes": 35,
-    "grid_hours": 15561,
-    "gaps_filled": 825,
+    "grid_hours": 15578,
+    "gaps_filled": 827,
     "still_missing": 1346,
     "completeness_pct": 91.4
   },
-  "fetched_at": "2026-11-29 07:22:36.491614+00:00",
+  "fetched_at": "2026-11-30 00:13:05.326877+00:00",
   "freshness": {
-    "last_observation": "2026-11-29 03:00:00+00:00",
+    "last_observation": "2026-11-29 20:00:00+00:00",
     "gap_hours": 4.0
   },
-  "last_observation": "2026-11-29 03:00:00+00:00"
+  "last_observation": "2026-11-29 20:00:00+00:00"
 }
