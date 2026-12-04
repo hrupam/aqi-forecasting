@@ -3,8 +3,8 @@
   "city": "Kolkata",
   "station": "Padmapukur, Howrah - WBPCB",
   "sensor_id": [
-    14883,
-    12234975
+    12234975,
+    14883
   ],
   "location_id": 5614,
   "station_forced": false,
@@ -15,20 +15,20 @@
   "city_lon": 88.3639,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 14141,
+    "raw_hours": 14150,
     "out_of_range": 14,
-    "low_coverage": 209,
+    "low_coverage": 210,
     "stuck_values": 34,
     "spikes": 5,
-    "grid_hours": 15683,
-    "gaps_filled": 588,
-    "still_missing": 1197,
+    "grid_hours": 15695,
+    "gaps_filled": 591,
+    "still_missing": 1198,
     "completeness_pct": 92.4
   },
-  "fetched_at": "2026-12-04 09:39:03.020371+00:00",
+  "fetched_at": "2026-12-04 20:44:38.912443+00:00",
   "freshness": {
-    "last_observation": "2026-12-04 05:00:00+00:00",
+    "last_observation": "2026-12-04 16:00:00+00:00",
     "gap_hours": 4.0
   },
-  "last_observation": "2026-12-04 05:00:00+00:00"
+  "last_observation": "2026-12-04 16:00:00+00:00"
 }

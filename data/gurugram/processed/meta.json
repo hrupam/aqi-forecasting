@@ -3,8 +3,8 @@
   "city": "Gurugram",
   "station": "R K Puram, Delhi - DPCC",
   "sensor_id": [
-    35,
-    12234787
+    12234787,
+    35
   ],
   "location_id": 17,
   "station_forced": false,
@@ -15,20 +15,20 @@
   "city_lon": 77.0266,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 13940,
+    "raw_hours": 13951,
     "out_of_range": 0,
-    "low_coverage": 304,
+    "low_coverage": 306,
     "stuck_values": 0,
     "spikes": 20,
-    "grid_hours": 15683,
-    "gaps_filled": 868,
+    "grid_hours": 15695,
+    "gaps_filled": 871,
     "still_missing": 1204,
     "completeness_pct": 92.3
   },
-  "fetched_at": "2026-12-04 09:47:36.452155+00:00",
+  "fetched_at": "2026-12-04 20:49:05.872534+00:00",
   "freshness": {
-    "last_observation": "2026-12-04 05:00:00+00:00",
-    "gap_hours": 4.0
+    "last_observation": "2026-12-04 17:00:00+00:00",
+    "gap_hours": 3.0
   },
-  "last_observation": "2026-12-04 05:00:00+00:00"
+  "last_observation": "2026-12-04 17:00:00+00:00"
 }
