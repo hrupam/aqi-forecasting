@@ -15,20 +15,20 @@
   "city_lon": 77.0266,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 13926,
+    "raw_hours": 13940,
     "out_of_range": 0,
-    "low_coverage": 303,
+    "low_coverage": 304,
     "stuck_values": 0,
     "spikes": 20,
-    "grid_hours": 15667,
-    "gaps_filled": 865,
+    "grid_hours": 15683,
+    "gaps_filled": 868,
     "still_missing": 1204,
     "completeness_pct": 92.3
   },
-  "fetched_at": "2026-12-03 17:24:40.714763+00:00",
+  "fetched_at": "2026-12-04 09:47:36.452155+00:00",
   "freshness": {
-    "last_observation": "2026-12-03 13:00:00+00:00",
+    "last_observation": "2026-12-04 05:00:00+00:00",
     "gap_hours": 4.0
   },
-  "last_observation": "2026-12-03 13:00:00+00:00"
+  "last_observation": "2026-12-04 05:00:00+00:00"
 }

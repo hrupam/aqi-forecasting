@@ -3,8 +3,8 @@
   "city": "Jaipur",
   "station": "Police Commissionerate, Jaipur - RSPCB",
   "sensor_id": [
-    14971,
-    12234805
+    12234805,
+    14971
   ],
   "location_id": 5633,
   "station_forced": false,
@@ -15,20 +15,20 @@
   "city_lon": 75.7873,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 13907,
+    "raw_hours": 13920,
     "out_of_range": 84,
     "low_coverage": 243,
     "stuck_values": 88,
     "spikes": 12,
-    "grid_hours": 15667,
-    "gaps_filled": 708,
+    "grid_hours": 15683,
+    "gaps_filled": 711,
     "still_missing": 1419,
-    "completeness_pct": 90.9
+    "completeness_pct": 91.0
   },
-  "fetched_at": "2026-12-03 17:22:33.036764+00:00",
+  "fetched_at": "2026-12-04 09:45:29.427830+00:00",
   "freshness": {
-    "last_observation": "2026-12-03 13:00:00+00:00",
+    "last_observation": "2026-12-04 05:00:00+00:00",
     "gap_hours": 4.0
   },
-  "last_observation": "2026-12-03 13:00:00+00:00"
+  "last_observation": "2026-12-04 05:00:00+00:00"
 }
