@@ -3,8 +3,8 @@
   "city": "Amritsar",
   "station": "Golden Temple, Amritsar - PPCB",
   "sensor_id": [
-    15088,
-    12235443
+    12235443,
+    15088
   ],
   "location_id": 5551,
   "station_forced": false,
@@ -15,20 +15,20 @@
   "city_lon": 74.8723,
   "tz": "Asia/Kolkata",
   "qc": {
-    "raw_hours": 13840,
+    "raw_hours": 13846,
     "out_of_range": 48,
     "low_coverage": 218,
     "stuck_values": 29,
     "spikes": 35,
-    "grid_hours": 15711,
-    "gaps_filled": 729,
+    "grid_hours": 15718,
+    "gaps_filled": 730,
     "still_missing": 1439,
     "completeness_pct": 90.8
   },
-  "fetched_at": "2026-12-05 12:01:46.001571+00:00",
+  "fetched_at": "2026-12-05 20:27:07.479088+00:00",
   "freshness": {
-    "last_observation": "2026-12-05 09:00:00+00:00",
-    "gap_hours": 3.0
+    "last_observation": "2026-12-05 16:00:00+00:00",
+    "gap_hours": 4.0
   },
-  "last_observation": "2026-12-05 09:00:00+00:00"
+  "last_observation": "2026-12-05 16:00:00+00:00"
 }
